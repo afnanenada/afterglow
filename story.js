@@ -9,7 +9,7 @@
   window.AFTERGLOW_STORY = [
     {
       id: "garden", number: "01", chapter: "CHAPTER 01 · THE GARDEN", title: "The Garden",
-      subtitle: "A Special Gift", bg: "assets/backgrounds/chapter01_garden.jpg", outfit: "hoodie",
+         subtitle: "A Special Gift", bg: "chapter01_garden.jpg", outfit: "hoodie",
       lines: [
         narrate("The screen fades in slowly. A seaside garden rests above the water. The plants stir in the evening breeze, and the ocean catches the last gold of the sunset. Ahmed sits quietly, looking toward the horizon."),
         say("...Oh.", "neutral"),
@@ -89,7 +89,7 @@
     },
     {
       id: "train", number: "02", chapter: "CHAPTER 02 · LAST TRAIN", title: "Last Train",
-      subtitle: "Between Departures", bg: "assets/backgrounds/chapter02_train.png", outfit: "jacket",
+           subtitle: "Between Departures", bg: "chapter02_train.png", outfit: "jacket",
       lines: [
         narrate("The scene fades in at an old railway station. Blue-hour light settles beneath the iron roof, and rain left on the platform reflects the station lamps. Ahmed waits beside a bench, wearing a grey jacket over a dark shirt."),
         say("You're late.", "neutral"),
@@ -149,7 +149,7 @@
     },
     {
       id: "market", number: "03", chapter: "CHAPTER 03 · NIGHT MARKET", title: "Night Market",
-      subtitle: "Things We Keep", bg: "assets/backgrounds/chapter03_market.png", outfit: "overshirt",
+             subtitle: "Things We Keep", bg: "chapter03_market.png", outfit: "overshirt",
       lines: [
         narrate("The night market glows beneath rows of lanterns. Warm light spills over little stalls, handwritten signs and rain-dark stones. Steam rises into the night. Ahmed stands beneath one lantern, now wearing an olive overshirt over a white T-shirt."),
         say("There you are.", "smiling"),
