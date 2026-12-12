@@ -63,7 +63,7 @@
   }
   function setExpression(expression) {
     const filename = expressions[expression] || expressions.neutral;
-    const src = `assets/characters/ahmed/${filename}`;
+        const src = `${filename}`;
     if (character.getAttribute("src") === src) return;
     character.classList.add("changing");
     setTimeout(() => { character.src = src; character.onload = () => character.classList.remove("changing"); }, 110);
