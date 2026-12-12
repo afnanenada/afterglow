@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#100b17">
+<title>AFTERGLOW — A Visual Novel</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<main id="app" class="shell">
+  <section id="titleScreen" class="title-screen">
+    <div class="title-content">
+      <div class="eyebrow">AN INTERACTIVE STORY IN THREE CHAPTERS</div>
+      <h1>AFTER<span>GLOW</span></h1>
+      <p class="subtitle">Some stories stay after the sun goes down.</p>
+      <div class="title-actions">
+        <button id="newGame" class="primary">Begin story <span>✦</span></button>
+        <button id="continueGame" class="ghost">Continue</button>
+      </div>
+      <p class="title-foot">THE GARDEN · LAST TRAIN · NIGHT MARKET</p>
+      <p class="title-note">One character. Three encounters. A conversation shaped by your choices.</p>
+    </div>
+    <div class="title-mark">A<br><span>V I S U A L&nbsp; N O V E L</span></div>
+  </section>
+
+  <section id="gameScreen" class="game-screen hidden">
+    <div class="scene" id="scene">
+      <div class="scene-vignette"></div>
+      <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="ambient ambient-three"></div>
+      <div class="chapter-label" id="chapterLabel">CHAPTER 01 · THE GARDEN</div>
+      <div class="top-actions">
+        <button id="logButton" aria-label="Dialogue history">LOG</button>
+        <button id="restartTop" title="Restart story">RESTART ↺</button>
+        <button id="menuButton">MENU</button>
+      </div>
+      <div class="character-wrap" id="characterWrap">
+        <img id="character" src="assets/characters/ahmed/ahmed_neutral.png" alt="Ahmed">
+      </div>
+      <div class="scene-caption" id="sceneCaption"></div>
+      <div class="chapter-card hidden" id="chapterCard"><span id="chapterCardNo">01</span><b id="chapterCardTitle">The Garden</b><small id="chapterCardSub">A SPECIAL GIFT</small></div>
+    </div>
+    <div class="story-ui">
+      <div id="choiceList" class="choices" aria-label="Dialogue choices"></div>
+      <div class="dialogue-panel" id="dialoguePanel">
+        <div class="speaker" id="speaker">Ahmed</div>
+        <p id="dialogueText" aria-live="polite"></p>
+        <div class="dialogue-bottom">
+          <span id="progress">01 · 01</span>
+          <div class="dialogue-tools">
+            <button id="historyButton" title="Dialogue history">HISTORY</button>
+            <button id="nextButton">CONTINUE <span>›</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="chapter-progress"><span id="progressFill"></span></div>
+    </div>
+  </section>
+
+  <section id="endingScreen" class="ending-screen hidden">
+    <div class="ending-content">
+      <div class="eyebrow" id="endingEyebrow">AFTERGLOW · ENDING</div>
+      <h2 id="endingTitle">The Light<br><em>We Leave On.</em></h2>
+      <p id="endingText"></p>
+      <div class="ending-actions">
+        <button id="playAgain" class="primary">Read again ↺</button>
+        <button id="endingMenu" class="ghost">Main menu</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="historyModal" class="modal hidden" aria-modal="true" role="dialog" aria-label="Dialogue history">
+    <div class="modal-card"><div class="modal-head"><b>Conversation log</b><button id="closeHistory">CLOSE ×</button></div><div id="historyList" class="history-list"></div></div>
+  </section>
+  <div id="toast" class="toast" role="status"></div>
+</main>
+<script src="js/story.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
